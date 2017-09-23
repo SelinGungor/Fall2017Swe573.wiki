@@ -9,5 +9,8 @@ Project Planning
 - [[Requirements]]
 - [[Project-Plan]]
 
+Project Tracking
+- [[Issue Tracking]]
+
 About Us
 - [[Team]]
