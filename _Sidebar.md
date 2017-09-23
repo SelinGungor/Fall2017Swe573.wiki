@@ -8,3 +8,6 @@ Project documents
 Project Planning
 - [[Requirements]]
 - [[Project-Plan]]
+
+About Us
+- [[Team]]
