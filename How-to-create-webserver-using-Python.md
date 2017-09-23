@@ -1,0 +1,18 @@
+#Client-Server
+A client-server application consists of a client program that consumes services provided by a server program.
+
+![](https://raw.githubusercontent.com/SelinGungor/Fall2017Swe573/master/images/Client-Server_Model2_tire.png)
+
+#Create client-server using Python
+
+We are going to use sockets which are the endpoints of a bidirectional communications channel.
+
+##Creating a socket:
+socket.socket(socket_family, socket_type)
+
+socket family: AF_INET is an address family that is used to designate the type of addresses that your socket can communicate with (in this case, Internet Protocol v4 addresses).
+
+socket type: SOCK_STREAM means that it is a TCP socket.
+
+##Server Socket Methods
+s.bind() binds the address hostname, port number.
