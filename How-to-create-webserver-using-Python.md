@@ -1,5 +1,5 @@
 # Client-Server
-A client-server application consists of a client program that consumes services provided by a server program.
+A Web server is a software  that uses HTTP to serve the files to clients. A client-server application consists of a client program that consumes services provided by a server program.
 
 ![](https://raw.githubusercontent.com/SelinGungor/Fall2017Swe573/master/images/Client-Server_Model2_tire.png)
 
