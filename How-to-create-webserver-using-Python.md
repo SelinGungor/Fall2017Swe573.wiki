@@ -23,8 +23,6 @@ s.bind() binds the address hostname, port number.
 s.connect() connecting to a web server
 
 ## General Socket Methods
-s.recv() receiving TCP message 
-
-s.send() sending TCP message 
-
-s.close() closing socket 
+s.recv() receiving TCP message  
+s.send() sending TCP message  
+s.close() closing socket  
