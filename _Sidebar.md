@@ -14,3 +14,4 @@ Project Tracking
 
 About Us
 - [[Team]]
+- [[Personal Notes]]
