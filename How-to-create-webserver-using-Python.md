@@ -9,8 +9,9 @@ We are going to use sockets which are the endpoints of a bidirectional communica
 
 ## Creating a socket:
 socket.socket(socket_family, socket_type)
+When you create a socket, you have to specify its address family, and then you can only use addresses of that type with the socket. 
 
-socket family: AF_INET is an address family that is used to designate the type of addresses that your socket can communicate with (in this case, Internet Protocol v4 addresses).
+socket family: AF_INET is an address family that is used to designate the type of addresses that your socket can communicate with.
 
 socket type: SOCK_STREAM means that it is a TCP socket.
 
