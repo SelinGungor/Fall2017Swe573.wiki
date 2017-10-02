@@ -5,5 +5,5 @@
 | #3 | Research how to create a web server | 30 mins  | 30 mins |
 | #4 | Customize the issue management system. | 2 hrs  | 2 hrs |
 | #5 | Document the research on the project repository  | 2 hrs  | 2 hrs |
-| #1 | Create time estimation page | 1 hr | - |
+| #6 | Create time estimation page | 1 hr | - |
 | #7 | Study python | 8 hrs  | - |
