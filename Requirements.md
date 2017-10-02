@@ -2,6 +2,8 @@ This page is created to document project requirements.
 
 ## Functional Requirements
 
+1. User should be able to access to web page from browser using desktop.
+1. User should be able to access to web page from browser using mobile devices. (should be mobile friendly)
 1. User should be able to see the count of people who are single in Valentine's day as a line graph time series data.
 1. User should be able to filter by location the count of people who are single in Valentine's day by selecting country using dropdownlist.
 1. User should be able to see the data in a yearly x axis.
