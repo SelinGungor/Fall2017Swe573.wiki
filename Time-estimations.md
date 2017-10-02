@@ -1,5 +1,5 @@
 | Issue | Introduction | Time estimated | Time spent |
-|---|---|---|
+|---|---|---|---|
 | #1 | Setup your project repository by creating a space on GitHub | 30 mins  | 30 mins |
 | #2 | Describe what this repository is about in main page | 1 hr  | 1 hr |
 | #3 | Research how to create a web server | 30 mins  | 30 mins |
