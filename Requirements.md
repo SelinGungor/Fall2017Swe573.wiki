@@ -9,6 +9,6 @@ This page is created to document project requirements.
 1. User should be able to select the years what s/he wants to see.
 
 
-##Non-Functional Requirements
+## Non-Functional Requirements
 1. User should be able to access to web page from browser using desktop.
 1. User should be able to access to web page from browser using mobile devices. (should be mobile friendly)
