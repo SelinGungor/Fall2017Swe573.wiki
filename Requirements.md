@@ -12,6 +12,7 @@
 
 ##### Filtering
  1. Users should be able to filter graph between selected time frames
+ 1. User should be able to filter by geo-location
 
 ##### Best day of week/month/year
  1. Users should be able to see their best day of week/month/year
