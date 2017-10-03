@@ -9,7 +9,7 @@ Project Planning
 - [[Requirements]]
 - [[Requirements elicitation questions]]
 - [[Project-Plan]]
-- [[Requirements [deprecated]]]
+- [[Requirements [deprecated] ]]
 
 Project Tracking
 - [[Time estimations]]
