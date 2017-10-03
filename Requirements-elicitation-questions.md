@@ -9,7 +9,7 @@
 
 ### Identify Users
 
-1. Who will use the mobile/web application?
+1. Who will use the web application?
 1. Should users be able to login to application?
 1. Should users be able to login to application via Twitter?
 1. If there is a sign-up process, which data will be required from the user?
