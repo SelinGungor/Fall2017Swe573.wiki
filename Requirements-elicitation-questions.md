@@ -14,6 +14,10 @@
 1. Should users be able to login to application via Twitter?
 1. If there is a sign-up process, which data will be required from the user?
 
+### Desired Features
+1. How much data will be kept?
+1. How long will data be kept?
+
 ### Success Criteria
 
 1. What is most important for success of the application?
