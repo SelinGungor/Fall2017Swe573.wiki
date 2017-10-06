@@ -12,4 +12,5 @@
 * After doing some research about the limitations of Twitter API, I've decided to change the project. So, all requirements are reviewed and revised. All requirement elicitation questions are revised.
 * Mockups are created for DeepYou.
 * Time estimations are updated.
-* Project plan and first milestones are prepared on ![craft.io](https://app.craft.io/product/2305843009764512517/plan/roadmap?v=timeline&t=months&p=single)  
+* Project plan and first milestones are prepared on 
+![craft.io](https://app.craft.io/product/2305843009764512517/plan/roadmap?v=timeline&t=months&p=single)  
