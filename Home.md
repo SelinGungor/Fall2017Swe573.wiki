@@ -1,3 +1,3 @@
-Welcome to the SingleYou wiki!
+Welcome to the DeepYou wiki!
 
 
