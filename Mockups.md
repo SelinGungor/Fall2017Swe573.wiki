@@ -5,3 +5,9 @@ Visual details about pages:
 1. DeepMe page  
 1. Profile page  
 1. 404 page
+
+---
+
+1. When a user visit DeepYou website, s/he will see the login page. If user want to continue to use the website, s/he has to login via Twitter account. If s/he doesn't have an Twitter account, she has to create one. :)
+
+![Login Page](https://github.com/SelinGungor/Fall2017Swe573/blob/master/design/mockups/LoginPage.png) 
