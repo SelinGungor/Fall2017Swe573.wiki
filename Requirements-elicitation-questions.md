@@ -2,6 +2,7 @@
 
 1. Should the data display a clear periodic pattern? (seasonality)
 1. Should the data follow a consistent upwards or downward slope? (trend)
+1. Should users be able to filter by location?
 1. What should we do for the the tweets which does not have geo-location data?
 1. Should the web application be mobile friendly?
 1. What does application need to do?
