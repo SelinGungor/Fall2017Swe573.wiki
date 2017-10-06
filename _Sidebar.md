@@ -11,6 +11,9 @@ Project Planning
 - [[Project-Plan]]
 - [[Requirements [deprecated] ]]
 
+Design Documents
+- [[Mockups]]
+
 Project Tracking
 - [[Time estimations]]
 - [[Issue Tracking]]
