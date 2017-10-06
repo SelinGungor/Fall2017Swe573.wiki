@@ -5,7 +5,6 @@
 1. What should we do for the the tweets which does not have geo-location data?
 1. Should the web application be mobile friendly?
 1. What does application need to do?
-1. How much data will be kept?
 
 ### Identify Users
 
