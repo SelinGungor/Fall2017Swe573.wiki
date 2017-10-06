@@ -13,4 +13,5 @@
 * Mockups are created for DeepYou.
 * Time estimations are updated.
 * Project plan and first milestones are prepared on 
-![craft io](https://app.craft.io/product/2305843009764512517/plan/roadmap?v=timeline&t=months&p=single)  
+![craft.io](https://app.craft.io/product/2305843009764512517/plan/roadmap?v=timeline&t=months&p=single)  
+![Login Page](https://github.com/SelinGungor/Fall2017Swe573/blob/master/design/mockups/LoginPage.png)
