@@ -16,3 +16,13 @@ Visual details about pages:
 
 ![Deep Me Page](https://github.com/SelinGungor/Fall2017Swe573/blob/master/design/mockups/DeepMePage.png) 
 
+3. When s/he clicks to profile picture on Deep Me page, she will be redirected to profile page. 
+ Using profile page, s/he can return back to Deep Me page by clicking DeepYou icon on the top of the page.
+ S/he can click "See the best day of the year" button to see best day of the year. :)
+ S/he can log out and redirect to log in page.
+
+![Profile Page](https://github.com/SelinGungor/Fall2017Swe573/blob/master/design/mockups/ProfilePage.png)
+
+4. If s/he follows a broken link or types an address that doesn’t exist, s/he will see 404 not found page.
+
+![404 Page](https://github.com/SelinGungor/Fall2017Swe573/blob/master/design/mockups/404Page.png)
