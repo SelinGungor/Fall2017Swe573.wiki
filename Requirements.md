@@ -16,5 +16,5 @@
  1. Users should be able to filter graph between selected time frames
  1. Users should be able to select time period using date-time pickers
 
-##### Best day of week/month/year
+##### Best day of year
  1. Users should be able to see their best day of year
