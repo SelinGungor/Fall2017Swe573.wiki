@@ -13,6 +13,7 @@ Project Planning
 
 Design Documents
 - [[Mockups]]
+- [[Use case diagram of DeepYou]]
 
 Project Tracking
 - [[Time estimations]]
