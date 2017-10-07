@@ -11,3 +11,4 @@
 | #9 | Create requirement elicitation page | 30 mins  | 30 mins |
 | #10 | Create project plan | 1 hr  | 1 hr |
 | #11 | Create mockups | 2 hr  | 5 hr |
+| #12 | Creating use case diagram | 2 hr  | 2 hr |
