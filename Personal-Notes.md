@@ -15,3 +15,14 @@
 * Project plan and first milestones are prepared on 
 ![craft.io](https://app.craft.io/product/2305843009764512517/plan/roadmap?v=timeline&t=months&p=single)
 * Use case diagram is created.
+
+
+### Week 4 
+
+* Twitter app created.  
+* Getting data from twitter api  
+* Build model  
+* Train model  
+* Feed model with twitter api  
+* Sentiment analysis pos or neg  
+* Show in basic graph  
