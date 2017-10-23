@@ -10,7 +10,7 @@
  1. Users should be able to see their emotional graph analysis changed by selected time period.
  1. Users should be able to see the graph as column chart.
  1. Users should be able to see number of tweets on the graph in y axis.
- 1. Users should be able to see their emotional graph based on joy, sad, anger, fear status.
+ 1. Users should be able to see their emotional graph based on joy, sad, anger, fear status.(if the data is available online)
 
 ##### Filtering
  1. Users should be able to filter graph between selected time frames
