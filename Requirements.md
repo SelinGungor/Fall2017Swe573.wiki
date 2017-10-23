@@ -18,3 +18,10 @@
 
 ##### Best day of year
  1. Users should be able to see their best day of year
+
+### Non-Functional Requirements
+ 1. Web presentation side of application shall be implemented using Bootstrap.
+ 1. Client side shall be a responsive web application.
+ 1. System shall use Twitter API to get tweets.
+ 1. System shall use nltk library for semantical analysis.
+ 1. The site should be compatible with Chrome. 
