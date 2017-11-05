@@ -15,6 +15,9 @@ Design Documents
 - [[Mockups]]
 - [[Use case diagram of DeepYou]]
 
+Deployment
+- [[Deployment Notes]]
+
 Project Tracking
 - [[Time estimations]]
 - [[Issue Tracking]]
