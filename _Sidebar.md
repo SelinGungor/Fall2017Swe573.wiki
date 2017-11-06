@@ -16,7 +16,8 @@ Design Documents
 - [[Use case diagram of DeepYou]]
 
 Deployment
-- [[Deployment Notes]]
+- [[Deployment Notes]] 
+- [[Deployment]]
 
 Project Tracking
 - [[Time estimations]]
