@@ -6,4 +6,8 @@ fun
 boredom  
 
 
-Clean data --> sed -i ‘/^@/d’ anger.csv
+Clean data which contains specific char-->   
+sed -i ‘/^@/d’ anger.csv  
+
+Delete line if contains that word -->
+sed -i '' '/happy/d' ./infile
