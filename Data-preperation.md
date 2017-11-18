@@ -11,3 +11,7 @@ sed -i ‘/^@/d’ anger.csv
 
 Delete line if contains that word -->  
 sed -i '' '/happy/d' ./infile
+
+
+change char -->  
+sed -i '' 's/~/,/g' ./worry.txt
