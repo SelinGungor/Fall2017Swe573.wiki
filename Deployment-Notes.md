@@ -19,4 +19,13 @@ Host *
  IdentityFile ~/.ssh/deepyou
 
 
-ssh-copy-id root@docker.deepyou
+ssh-copy-id root@docker.deepyou  
+
+
+
+
+Create requirement.txt automatically
+
+`pip install pipreqs`
+
+`pipreqs /path/to/project`
