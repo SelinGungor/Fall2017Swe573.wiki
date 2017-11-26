@@ -32,3 +32,7 @@
 * Datepicker investigation
 * Non-functional requirements are updated
 * UI improvements
+
+### Week 9
+* Emotional dtaa showed on graph on web browser
+* Datepicker is implemented
