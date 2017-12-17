@@ -22,6 +22,7 @@ Testing
 - [[Test Cases]]
 
 Deployment
+- [[Deployment Instructions]]
 - [[Deployment Notes]] 
 - [[Deployment]]
 
