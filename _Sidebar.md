@@ -18,8 +18,8 @@ Design Documents
 Development
 - [[Data preperation]]
 
-Testing
--[[Test Cases]]
+Testing  
+- [[Test Cases]]
 
 Deployment
 - [[Deployment Notes]] 
