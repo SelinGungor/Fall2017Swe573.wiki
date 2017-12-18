@@ -16,9 +16,6 @@
  1. Users should be able to filter graph between selected time frames
  1. Users should be able to select time period using date-time pickers
 
-##### Best day of year
- 1. Users should be able to see their best day of year
-
 ### Non-Functional Requirements
  1. Web presentation side of application shall be implemented using Bootstrap.
  1. Client side shall be a responsive web application.
